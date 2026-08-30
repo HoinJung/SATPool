@@ -1,0 +1,31 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Experiment artefacts (can be large and/or machine-specific)
+cache/
+cache_files/
+checkpoint/
+checkpoints/
+embeddings/
+results/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.index
+
+# Downloaded or locally prepared datasets
+data/
+wiki_nq_subset/
+wiki_hotpot_subset/
+kilt_wikipedia/
+qags/
+*_image_to_text/
+
+# Editor and OS files
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,17 @@
+# Tested with Python 3.10+ and a CUDA-enabled PyTorch installation when using a GPU.
+torch>=2.0
+torchvision>=0.15
+transformers>=4.37
+datasets>=2.16
+sentence-transformers>=2.2
+faiss-cpu>=1.7.4
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.3
+scipy>=1.10
+Pillow>=9.0
+tqdm>=4.65
+wandb>=0.16
+bert-score>=0.3.13
+aiohttp>=3.9
+ultralytics>=8.0
